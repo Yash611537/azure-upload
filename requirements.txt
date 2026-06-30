@@ -1,0 +1,5 @@
+rich==14.1.0
+pandas==2.3.1
+tqdm==4.67.1
+psutil==7.0.0
+python-dateutil==2.9.0.post0

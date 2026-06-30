@@ -1,0 +1,10 @@
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.env
+*.log
+checkpoints/
+upload_logs/
+csv/
+logs/
